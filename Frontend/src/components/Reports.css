@@ -1,0 +1,86 @@
+.reports-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.reports-header h2 {
+  color: var(--primary);
+  font-size: 24px;
+}
+
+.reports-header p {
+  color: #526D82;
+  margin-bottom: 20px;
+}
+
+/* Cards */
+.report-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.report-card {
+  background-color: white;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 5px solid var(--primary);
+}
+
+.report-card h3 {
+  font-size: 14px;
+  color: #526D82;
+  margin-bottom: 6px;
+}
+
+.report-card span {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* Table */
+.reports-table-container {
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.reports-table th,
+.reports-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--muted);
+  text-align: left;
+}
+
+.reports-table th {
+  background-color: var(--background);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.reports-table tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Button */
+.view-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--primary);
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.view-btn:hover {
+  opacity: 0.9;
+}

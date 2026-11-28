@@ -1,0 +1,132 @@
+.dashboard-page {
+  padding: 16px 24px;
+  background-color: #DDE6ED;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  color: #27374D;
+}
+
+.dashboard-header p {
+  margin: 2px 0 0;
+  color: #526D82;
+  font-size: 14px;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.dash-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  border-left: 5px solid #27374D;
+  box-shadow: 0 8px 20px rgba(39, 55, 77, 0.08);
+}
+
+.dash-card h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #526D82;
+}
+
+.dash-card span {
+  font-size: 30px;
+  font-weight: 700;
+  color: #27374D;
+}
+
+.dash-card.alert {
+  border-left-color: #b42318;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+  box-shadow: 0 8px 20px rgba(39, 55, 77, 0.08);
+}
+
+.dashboard-card h3 {
+  margin: 0 0 12px;
+  color: #27374D;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table th {
+  background-color: #9DB2BF;
+  padding: 12px;
+  text-align: left;
+  color: #27374D;
+}
+
+.dashboard-table td {
+  padding: 12px;
+  border-bottom: 1px solid #DDE6ED;
+  color: #27374D;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.approved {
+  background-color: #e6f4ea;
+  color: #1e7f34;
+}
+
+.status.pending {
+  background-color: #fff4cc;
+  color: #a87900;
+}
+
+.status.rejected {
+  background-color: #fdecea;
+  color: #b42318;
+}
+
+.dashboard-overview {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.overview-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(39, 55, 77, 0.08);
+}
+
+.overview-card h4 {
+  margin: 0 0 6px;
+  color: #526D82;
+  font-size: 14px;
+}
+
+.overview-card p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #27374D;
+}
+
+.healthy {
+  color: #1e7f34;
+}

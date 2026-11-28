@@ -1,0 +1,221 @@
+/* Add Button */
+.add-btn {
+  background-color: #27374D;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #526D82;
+}
+
+/* Delete button */
+.btn.delete {
+  background-color: #9DB2BF;
+  color: #27374D;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(39, 55, 77, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+}
+
+.modal h3 {
+  margin-bottom: 12px;
+  color: #27374D;
+}
+
+.modal input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #9DB2BF;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancel-btn {
+  background: #9DB2BF;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.maintenance-page {
+  padding: 24px;
+  background-color: #DDE6ED;
+  min-height: calc(100vh - 60px);
+}
+
+/* Header */
+.maintenance-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.maintenance-header h2 {
+  margin: 0;
+  color: #27374D;
+}
+
+.maintenance-header p {
+  margin-top: 4px;
+  color: #526D82;
+  font-size: 14px;
+}
+
+/* Add Button */
+.add-btn {
+  background-color: #27374D;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #526D82;
+}
+
+/* Card */
+.maintenance-card {
+  margin-top: 20px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(39, 55, 77, 0.08);
+}
+
+/* Table */
+.maintenance-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.maintenance-table th {
+  background-color: #9DB2BF;
+  padding: 12px;
+  text-align: left;
+  color: #27374D;
+}
+
+.maintenance-table td {
+  padding: 12px;
+  border-bottom: 1px solid #DDE6ED;
+}
+
+/* Status */
+.status {
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fff4cc;
+  color: #a87900;
+}
+
+.status.in-progress {
+  background: #e7f0ff;
+  color: #1d4ed8;
+}
+
+.status.completed {
+  background: #e6f4ea;
+  color: #1e7f34;
+}
+
+/* Buttons */
+.btn {
+  margin-right: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn.approve {
+  background-color: #526D82;
+  color: white;
+}
+
+.btn.complete {
+  background-color: #27374D;
+  color: white;
+}
+
+.btn.delete {
+  background-color: #9DB2BF;
+  color: #27374D;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(39, 55, 77, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+}
+
+.modal h3 {
+  margin-bottom: 12px;
+  color: #27374D;
+}
+
+.modal input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #9DB2BF;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancel-btn {
+  background: #9DB2BF;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}

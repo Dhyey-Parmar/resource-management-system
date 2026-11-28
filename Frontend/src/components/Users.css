@@ -1,0 +1,183 @@
+.users-page {
+  padding: 24px;
+  background-color: #DDE6ED;
+  min-height: calc(100vh - 60px);
+}
+
+/* Header */
+.users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.users-header h2 {
+  color: #27374D;
+}
+
+.add-btn {
+  background-color: #27374D;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Stats */
+.user-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 5px solid #27374D;
+}
+
+.stat-card h4 {
+  color: #526D82;
+  font-size: 14px;
+}
+
+.stat-card span {
+  font-size: 26px;
+  font-weight: bold;
+  color: #27374D;
+}
+
+/* Search */
+.user-search input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #9DB2BF;
+  margin-bottom: 16px;
+}
+
+/* Table */
+.users-table-container {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th {
+  background: #9DB2BF;
+  padding: 12px;
+  color: #27374D;
+  text-align: left;
+}
+
+.users-table td {
+  padding: 12px;
+  border-bottom: 1px solid #DDE6ED;
+}
+
+/* User */
+.user-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background: #27374D;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Status */
+.status.active {
+  background: #e6f4ea;
+  color: #1e7f34;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.status.inactive {
+  background: #fdecea;
+  color: #b42318;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn.edit {
+  background: #e0f2fe;
+}
+
+.btn.toggle {
+  background: #fff4cc;
+}
+
+.btn.delete {
+  background: #9DB2BF;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(39, 55, 77, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 360px;
+}
+
+.modal input,
+.modal select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #9DB2BF;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancel-btn {
+  background: #9DB2BF;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
