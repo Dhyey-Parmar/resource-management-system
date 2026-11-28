@@ -410,3 +410,4 @@ All API endpoints are prefixed with `/api`. Protected routes require the JWT tok
 ## 📄 License
 
 This project is licensed under the [ISC License](LICENSE).
+"# resource-management-system" 
